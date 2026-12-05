@@ -6,8 +6,8 @@ from langchain.chains import RetrievalQA
 import os
 from langchain_community.document_loaders.csv_loader import CSVLoader
 
-# Set up the Google API key
-os.environ["GOOGLE_API_KEY"] = "AIzaSyCp9dlPhLqOphZ2dhiNEZ5qwUrGbr2nm1E"
+# Set up the Google API key (stored in Streamlit secrets, never in the repo)
+os.environ["GOOGLE_API_KEY"] = st.secrets["GOOGLE_API_KEY"]
 
 # Define file path for the FAISS index
 db_file_path = "FAISS_Index"
