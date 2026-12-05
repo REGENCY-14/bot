@@ -13,8 +13,8 @@ os.environ["GOOGLE_API_KEY"] = st.secrets["GOOGLE_API_KEY"]
 db_file_path = "FAISS_Index"
 
 # Initialize embeddings and language model
-embeddings = GoogleGenerativeAIEmbeddings(model="models/embedding-001")
-llm = ChatGoogleGenerativeAI(model="gemini-pro", temperature=0.2)
+embeddings = GoogleGenerativeAIEmbeddings(model="models/gemini-embedding-001")
+llm = ChatGoogleGenerativeAI(model="gemini-2.5-flash", temperature=0.2)
 
 # Function to create a vector database from a data loader
 def create_vector_db(loader):
